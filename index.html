@@ -5,14 +5,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bootstrap demo</title>
-  <style>
-    body {
-      text-align: center;
-    }
-  </style>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
     integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-</head>
+  <style>
+  td, th {
+    white-space: nowrap;
+  }
+</style>
+  </head>
 
 <body>
   <nav class="navbar navbar-expand-lg bg-body-tertiary">
@@ -61,31 +61,31 @@
     <main>
       <div class="row row-cols-1 row-cols-md-3 mb-3 text-center">
         <div class="col">
-          <div class="card mb-4 rounded-3 shadow-sm">
-            <div class="card-header py-3">
-              <h4 class="my-0 fw-normal">Temperatures</h4>
+          <div class="card mb-4 rounded-3 shadow-sm border-primary">
+            <div class="card-header py-3 text-bg-primary border-primary">
+              <h4 class="my-0 fw-normal">Temperature</h4>
             </div>
             <div class="card-body">
               <h1 class="card-title pricing-card-title"><span id="temp2"></span><small class="text-body-secondary fw-light"></span><span>&#8451;</span></small></h1>
               <ul class="list-unstyled mt-3 mb-4">
-                <li>Temperature is<span id="temp"></span></li>
-                <li>Min_temp is<span id="min_temp"></span></li>
-                <li>Max_temp is<span id="max_temp"></span></li>
-              </ul> <button type="button" class="w-100 btn btn-lg btn-outline-primary">Sign up for free</button>
+                <li>Temperature is <span id="temp"></span></li>
+                <li>Min_temp is <span id="min_temp"></span></li>
+                <li>Max_temp is <span id="max_temp"></span></li>
+              </ul>  
             </div>
           </div>
         </div>
         <div class="col">
-          <div class="card mb-4 rounded-3 shadow-sm">
-            <div class="card-header py-3">
+          <div class="card mb-4 rounded-3 shadow-sm border-primary">
+            <div class="card-header py-3 text-bg-primary border-primary">
               <h4 class="my-0 fw-normal">Humidity</h4>
             </div>
             <div class="card-body">
-              <h1 class="card-title pricing-card-title"><span id="humidity2"></span> %<small class="text-body-secondary fw-light">/mo</small></h1>
-              <ul class="list-unstyled mt-3 mb-4"></ul>
-                <li>Feels Like is<span id="feels_like"></span></li>
-                <li>Humidity is<span id="humidity"></span></li>
-              </ul> <button type="button" class="w-100 btn btn-lg btn-primary">Get started</button>
+              <h1 class="card-title pricing-card-title"><span id="humidity2"></span><small class="text-body-secondary fw-light">%</small></h1>
+              <ul class="list-unstyled mt-3 mb-4">
+                <li>Feels Like is <span id="feels_like"></span></li>
+                <li>Humidity is <span id="humidity"></span></li>
+              </ul> 
             </div>
           </div>
         </div>
@@ -95,23 +95,23 @@
               <h4 class="my-0 fw-normal">Wind Info</h4>
             </div>
             <div class="card-body">
-              <h1 class="card-title pricing-card-title"><span id="wind_speed2"></span> m/s<small class="text-body-secondary fw-light"> km/hr</small></h1>
+              <h1 class="card-title pricing-card-title"><span id="wind_speed2"></span><small class="text-body-secondary fw-light"> km/hr</small></h1>
               <ul class="list-unstyled mt-3 mb-4">
-                <li>Wind Degree is<span id="wind_degrees"></span></li>
-                <li>Wind Speed is<span id="wind_speed"></span></li>
-                <li>Sunrise Time is<span id="sunrise"></span></li>
-                <li>Sunret Time is<span id="sunset"></span></li>
-              </ul> <button type="button" class="w-100 btn btn-lg btn-primary">Contact us</button>
+                <li>Wind Degree is <span id="wind_degrees"></span></li>
+                <li>Wind Speed is <span id="wind_speed"></span></li>
+                <li>Sunrise Time is <span id="sunrise"></span></li>
+                <li>Sunret Time is <span id="sunset"></span></li>
+              </ul>
             </div>
           </div>
         </div>
       </div>
       <h2 class="display-6 text-center mb-4">Weather of other common places</h2>
       <div class="table-responsive">
-        <table class="table text-center">
+        <table class="table text-center align-middle">
           <thead>
             <tr>
-              <th style="width: 22%;">Cloud_pct</th>
+              <th>city</th>
               <th style="width: 22%;">Feels_like</th>
               <th style="width: 22%;">Humidity</th>
               <th style="width: 22%;">Max_temp</th>
@@ -126,58 +126,53 @@
           <tbody>
             <tr>
               <th scope="row" class="text-start">Shanghai</th>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              
+              <td><span id="Shanghai_feels_like"></span></td>
+              <td><span id="Shanghai_humidity"></span></td>
+              <td><span id="Shanghai_max_temp"></span></td>
+              <td><span id="Shanghai_min_temp"></span></td>
+              <td><span id="Shanghai_sunrise"></span></td>
+              <td><span id="Shanghai_sunset"></span></td>
+              <td><span id="Shanghai_temp"></span></td>
+              <td><span id="Shanghai_wind_degree"></span></td>
+              <td><span id="Shanghai_wind_speed"></span></td>
             </tr>
             <tr>
               <th scope="row" class="text-start">Boston</th>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
+              <td><span id="Boston_feels_like"></span></td>
+              <td><span id="Boston_humidity"></span></td>
+              <td><span id="Boston_max_temp"></span></td>
+              <td><span id="Boston_min_temp"></span></td>
+              <td><span id="Boston_sunrise"></span></td>
+              <td><span id="Boston_sunset"></span></td>
+              <td><span id="Boston_temp"></span></td>
+              <td><span id="Boston_wind_degree"></span></td>
+              <td><span id="Boston_wind_speed"></span></td>
             </tr>
           </tbody>
           <tbody>
             <tr>
               <th scope="row" class="text-start">Lucknow</th>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
+              <td><span id="Lucknow_feels_like"></span></td>
+              <td><span id="Lucknow_humidity"></span></td>
+              <td><span id="Lucknow_max_temp"></span></td>
+              <td><span id="Lucknow_min_temp"></span></td>
+              <td><span id="Lucknow_sunrise"></span></td>
+              <td><span id="Lucknow_sunset"></span></td>
+              <td><span id="Lucknow_temp"></span></td>
+              <td><span id="Lucknow_wind_degree"></span></td>
+              <td><span id="Lucknow_wind_speed"></span></td>
             </tr>
             <tr>
               <th scope="row" class="text-start">Kolkata</th>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
-              <td>2</td>
+              <td><span id="Kolkata_feels_like"></span></td>
+              <td><span id="Kolkata_humidity"></span></td>
+              <td><span id="Kolkata_max_temp"></span></td>
+              <td><span id="Kolkata_min_temp"></span></td>
+              <td><span id="Kolkata_sunrise"></span></td>
+              <td><span id="Kolkata_sunset"></span></td>
+              <td><span id="Kolkata_temp"></span></td>
+              <td><span id="Kolkata_wind_degree"></span></td>
+              <td><span id="Kolkata_wind_speed"></span></td>
             </tr>
           </tbody>
         </table>
